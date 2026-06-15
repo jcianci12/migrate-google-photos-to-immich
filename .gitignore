@@ -1,0 +1,41 @@
+# Secrets
+secret-token.json
+token_*.pickle
+.env
+
+# Downloads
+photos/
+test_photos/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+venv/
+
+# Ruff cache
+.ruff_cache/
+
+# State/logs
+pipeline_state.json
+pipeline.log
+uploaded_files.json
+uploaded_to_immich.json
+downloaded.json
+session.log
+*.log
+experiment_results.json
+
+# Browser profiles
+browser_profile/
+
+# Experiment scratch scripts are kept in experiments/ but tracked for reference
+
+# IDE
+.vscode/
+.idea/
+*.code-workspace
+
+# OS
+Thumbs.db
+.DS_Store
